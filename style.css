@@ -1,0 +1,76 @@
+
+/* RESET */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: rgb(8, 174, 224);
+}
+
+/* 🌌 GALAXY BACKGROUND */
+body {
+    background: radial-gradient(circle at top, #7301de, #000000);
+    overflow-x: hidden;
+}
+
+/* ✨ STARS EFFECT */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    background-image: 
+        radial-gradient(
+            rgb(223, 234, 11) 1px, transparent 1px),
+        radial-gradient(rgba(251, 200, 14, 0.896) 1px, transparent 1px);
+    background-size: 50px 50px, 100px 100px;
+    animation: twinkle 5s infinite linear;
+    z-index: -1;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.5; }
+    to { opacity: 3; }
+}
+
+/* 📦 SECTION BOX DESIGN */
+section {
+    width: 80%;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 15px;
+    
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    
+    box-shadow: 0 0 20px rgba(128, 12, 235, 0.81);
+}
+
+/* ✨ HEADINGS */
+h1, h2, h3 {
+    text-align: center;
+    color: #0a052a;
+}
+
+/* 🖼 IMAGES */
+img {
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* 📋 TABLE CENTER */
+table {
+    margin: auto;
+}
+
+/* 💫 HOVER EFFECT */
+section:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+/* 🌟 LINE STYLE */
+hr {
+    border: 1px solid rgba(89, 8, 155, 0.2);
+}
